@@ -1,0 +1,489 @@
+{
+  "collection": "STL Workbench original geometry fixtures",
+  "version": 1,
+  "license": "CC0-1.0",
+  "model_count": 20,
+  "models": [
+    {
+      "id": "calibration-block",
+      "label": "Calibration block",
+      "format": "STL",
+      "path": "stl/calibration-block.stl",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "ASCII",
+      "bytes": 1577,
+      "triangles": 12,
+      "vertices": 8,
+      "dimensions_mm": [
+        40.0,
+        30.0,
+        20.0
+      ],
+      "sha256": "f82d91395179c91bcc35a1b05788e7f1da1fd07c3b4578cc104a8d3b6e5e5c49",
+      "tags": [
+        "dimensions",
+        "flat faces"
+      ],
+      "description": "A 40 × 30 × 20 mm block for checking scale, axis directions and flat surfaces."
+    },
+    {
+      "id": "flanged-spool",
+      "label": "Flanged spool",
+      "format": "STL",
+      "path": "stl/flanged-spool.stl",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "binary",
+      "bytes": 64084,
+      "triangles": 1280,
+      "vertices": 640,
+      "dimensions_mm": [
+        44.0,
+        44.0,
+        32.0
+      ],
+      "sha256": "1e59e545cf0b316c5d99552539ba8a7befb38c45cccca585bd2022f45a07260c",
+      "tags": [
+        "through-hole",
+        "overhangs",
+        "curves"
+      ],
+      "description": "A hollow spool with two wide flanges, a narrow barrel and an 18 mm through-bore."
+    },
+    {
+      "id": "thin-wall-cup",
+      "label": "Thin-wall cup",
+      "format": "STL",
+      "path": "stl/thin-wall-cup.stl",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "ASCII",
+      "bytes": 90983,
+      "triangles": 512,
+      "vertices": 258,
+      "dimensions_mm": [
+        40.0,
+        40.0,
+        40.0
+      ],
+      "sha256": "f73fb7a9acd60dfff8b74be92fbc17836a3232298c119f49e7f86924466f1b9a",
+      "tags": [
+        "thin walls",
+        "cavity"
+      ],
+      "description": "A cup with 1.2 mm walls and a 2 mm base. Useful for future wall-thickness analysis."
+    },
+    {
+      "id": "curved-vase",
+      "label": "Curved vase",
+      "format": "STL",
+      "path": "stl/curved-vase.stl",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "binary",
+      "bytes": 105684,
+      "triangles": 2112,
+      "vertices": 1058,
+      "dimensions_mm": [
+        44.0,
+        44.0,
+        48.0
+      ],
+      "sha256": "bf21a3f3309d05a4a3be382a3d3737aa5260a29684492892271b2b3c6e4d8b1f",
+      "tags": [
+        "curvature",
+        "hollow"
+      ],
+      "description": "A hollow vase with changing slopes, a narrow neck and curved transitions."
+    },
+    {
+      "id": "stepped-pyramid",
+      "label": "Stepped pyramid",
+      "format": "STL",
+      "path": "stl/stepped-pyramid.stl",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "ASCII",
+      "bytes": 8090,
+      "triangles": 64,
+      "vertices": 34,
+      "dimensions_mm": [
+        50.0,
+        50.0,
+        32.0
+      ],
+      "sha256": "6fa10405a434f740a543eb96d145442f0ef36a933b8b56a9956596e1e7045b75",
+      "tags": [
+        "ledges",
+        "height changes"
+      ],
+      "description": "Four square terraces with repeated 8 mm height changes and sharp horizontal ledges."
+    },
+    {
+      "id": "arched-bridge",
+      "label": "Arched bridge",
+      "format": "STL",
+      "path": "stl/arched-bridge.stl",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "binary",
+      "bytes": 7684,
+      "triangles": 152,
+      "vertices": 78,
+      "dimensions_mm": [
+        60,
+        20.0,
+        40.0
+      ],
+      "sha256": "8f607d1af0a50e4c46283af2db6635fd85c65dfc31ba28df11151b5d088d2094",
+      "tags": [
+        "arch",
+        "unsupported regions"
+      ],
+      "description": "A bridge with a curved underside and two feet for future overhang and support analysis."
+    },
+    {
+      "id": "helical-ramp",
+      "label": "Helical ramp",
+      "format": "STL",
+      "path": "stl/helical-ramp.stl",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "binary",
+      "bytes": 58084,
+      "triangles": 1160,
+      "vertices": 582,
+      "dimensions_mm": [
+        47.991776,
+        47.995431,
+        43.0
+      ],
+      "sha256": "7607a1d3504c294976f50c8fc734a812957ba80df3dffa1aea7fac2c53845937",
+      "tags": [
+        "continuous slope",
+        "curvature"
+      ],
+      "description": "A solid ribbon rising through 1.4 turns with a constant 3 mm vertical thickness."
+    },
+    {
+      "id": "rounded-dome",
+      "label": "Rounded dome",
+      "format": "STL",
+      "path": "stl/rounded-dome.stl",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "binary",
+      "bytes": 230484,
+      "triangles": 4608,
+      "vertices": 2306,
+      "dimensions_mm": [
+        50.0,
+        50.0,
+        25.0
+      ],
+      "sha256": "7a1eb63312e922234176defe500dd8c5bc5afa155a1bae87d37167ebb6767f2c",
+      "tags": [
+        "shallow slopes",
+        "adaptive layers"
+      ],
+      "description": "A closed hemisphere whose progressively shallower slopes make layer stepping easy to study."
+    },
+    {
+      "id": "gear-wheel",
+      "label": "Gear wheel",
+      "format": "OBJ",
+      "path": "obj/gear-wheel.obj",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "OBJ",
+      "bytes": 7031,
+      "triangles": 284,
+      "vertices": 144,
+      "dimensions_mm": [
+        47.817346,
+        48.0,
+        10.0
+      ],
+      "sha256": "fdfbe65fb0510fedec37f525f6a80d338e3cfce8f5b86bb9c20d97c2f6d257f6",
+      "tags": [
+        "fine edges",
+        "concavity"
+      ],
+      "description": "An 18-tooth geometric wheel. This is a mesh fixture, not a rated mechanical gear."
+    },
+    {
+      "id": "mounting-bracket",
+      "label": "Mounting bracket",
+      "format": "OBJ",
+      "path": "obj/mounting-bracket.obj",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "OBJ",
+      "bytes": 380,
+      "triangles": 20,
+      "vertices": 12,
+      "dimensions_mm": [
+        45.0,
+        24.0,
+        40.0
+      ],
+      "sha256": "8796753344220968589ad25171f7e05ffa24e83a0f7347171a3503d84119593c",
+      "tags": [
+        "right angles",
+        "uneven walls"
+      ],
+      "description": "An L-shaped bracket with two different wall thicknesses and a long horizontal foot."
+    },
+    {
+      "id": "faceted-planter",
+      "label": "Faceted planter",
+      "format": "OBJ",
+      "path": "obj/faceted-planter.obj",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "OBJ",
+      "bytes": 981,
+      "triangles": 48,
+      "vertices": 26,
+      "dimensions_mm": [
+        58.0,
+        50.229473,
+        40.0
+      ],
+      "sha256": "2630ea193e14c65a59e38920f200c820e45b2f04484beb4d586bccc534343cad",
+      "tags": [
+        "hollow",
+        "facets"
+      ],
+      "description": "A six-sided hollow planter with sloping walls, a thick rim and a closed base."
+    },
+    {
+      "id": "twisted-column",
+      "label": "Twisted column",
+      "format": "OBJ",
+      "path": "obj/twisted-column.obj",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "OBJ",
+      "bytes": 4993,
+      "triangles": 200,
+      "vertices": 102,
+      "dimensions_mm": [
+        24.407376,
+        24.407376,
+        60.0
+      ],
+      "sha256": "b981a0b83fbc1485ff979ae65cf35967080e3911ec0494443f67d72a24a1d193",
+      "tags": [
+        "twist",
+        "changing cross-section"
+      ],
+      "description": "A rectangular column twisting 90 degrees across a 60 mm height."
+    },
+    {
+      "id": "storage-tray",
+      "label": "Storage tray",
+      "format": "3MF",
+      "path": "3mf/storage-tray.3mf",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "3MF",
+      "bytes": 1157,
+      "triangles": 28,
+      "vertices": 16,
+      "dimensions_mm": [
+        60.0,
+        40.0,
+        18.0
+      ],
+      "sha256": "e317c1a8705e5a4fd61fa7527987dff4b6e91dbff4ce3a946bb073838b9c21c9",
+      "tags": [
+        "cavity",
+        "thin walls"
+      ],
+      "description": "An open rectangular tray with 2 mm walls and a 3 mm base."
+    },
+    {
+      "id": "support-overhang",
+      "label": "T-shaped overhang",
+      "format": "3MF",
+      "path": "3mf/support-overhang.3mf",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "3MF",
+      "bytes": 1159,
+      "triangles": 28,
+      "vertices": 16,
+      "dimensions_mm": [
+        50,
+        16.0,
+        42.0
+      ],
+      "sha256": "291fdbad3611063f8619a768476a494fd2f4088b506e3a17535754cc7970a66a",
+      "tags": [
+        "overhang",
+        "support planning"
+      ],
+      "description": "A wide horizontal beam on a narrow stem for support-planning experiments."
+    },
+    {
+      "id": "nested-parts",
+      "label": "Nested parts",
+      "format": "3MF",
+      "path": "3mf/nested-parts.3mf",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "3MF",
+      "bytes": 1263,
+      "triangles": 40,
+      "vertices": 24,
+      "dimensions_mm": [
+        70.0,
+        50.0,
+        20.0
+      ],
+      "sha256": "59efc96e6bf4bda348d95e80e516efa238deb54060b6d591c98a7497174ad14c",
+      "tags": [
+        "two components",
+        "clearance"
+      ],
+      "description": "A tray and a separate rectangular insert with an air gap. A deliberately disconnected assembly."
+    },
+    {
+      "id": "ribbed-knob",
+      "label": "Ribbed knob",
+      "format": "3MF",
+      "path": "3mf/ribbed-knob.3mf",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "3MF",
+      "bytes": 9554,
+      "triangles": 1024,
+      "vertices": 514,
+      "dimensions_mm": [
+        40.2,
+        40.2,
+        22.0
+      ],
+      "sha256": "62b6cab482845dbe707a801c9a7034cfdc9b6101e052dfaa41f0eaf5debb4e66",
+      "tags": [
+        "small features",
+        "grip ridges"
+      ],
+      "description": "A closed knob with sixteen grip ridges and chamfered top and bottom transitions."
+    },
+    {
+      "id": "rounded-housing",
+      "label": "Rounded housing",
+      "format": "GLB",
+      "path": "glb/rounded-housing.glb",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "m",
+      "encoding": "GLB",
+      "bytes": 5972,
+      "triangles": 288,
+      "vertices": 146,
+      "dimensions_mm": [
+        60.0,
+        40.0,
+        20.0
+      ],
+      "sha256": "9c3bcdccd26708da951a8cba29660032ff266c0afe2533bf815e1dcb4a42ee1c",
+      "tags": [
+        "rounded corners",
+        "material"
+      ],
+      "description": "A rounded enclosure blank with chamfered transitions. GLB stores positions in metres."
+    },
+    {
+      "id": "radial-fan",
+      "label": "Radial fan",
+      "format": "GLB",
+      "path": "glb/radial-fan.glb",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "m",
+      "encoding": "GLB",
+      "bytes": 3080,
+      "triangles": 124,
+      "vertices": 64,
+      "dimensions_mm": [
+        59.568518,
+        59.568518,
+        8.0
+      ],
+      "sha256": "626176aa948d56cdeee17d6e7d3bf88ceea3bbed13c380c82ada22597d99bfed",
+      "tags": [
+        "radial detail",
+        "concavity"
+      ],
+      "description": "An eight-blade solid outline for inspecting small gaps and repeated radial features."
+    },
+    {
+      "id": "precision-block",
+      "label": "Precision block",
+      "format": "STEP",
+      "path": "step/precision-block.step",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "STEP",
+      "bytes": 8289,
+      "triangles": 12,
+      "vertices": 8,
+      "dimensions_mm": [
+        40.0,
+        30.0,
+        18.0
+      ],
+      "sha256": "85baa478126765485bb0d83927694ed64798401f34f0a90c17417212bef51147",
+      "tags": [
+        "planar CAD",
+        "units"
+      ],
+      "description": "A 40 × 30 × 18 mm solid represented as a planar STEP boundary representation."
+    },
+    {
+      "id": "tapered-wedge",
+      "label": "Tapered wedge",
+      "format": "STEP",
+      "path": "step/tapered-wedge.step",
+      "license": "CC0-1.0",
+      "source": "../tools/generate_models.py",
+      "units": "mm",
+      "encoding": "STEP",
+      "bytes": 8469,
+      "triangles": 12,
+      "vertices": 8,
+      "dimensions_mm": [
+        50.0,
+        30.0,
+        25.0
+      ],
+      "sha256": "b516956d116f171ed8293d6ea04e5651fb4d11be065f6f942f40820e6a5de686",
+      "tags": [
+        "sloping face",
+        "planar CAD"
+      ],
+      "description": "A closed wedge with a sloping top, represented as a planar STEP boundary representation."
+    }
+  ]
+}

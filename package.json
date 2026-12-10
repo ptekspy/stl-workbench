@@ -1,0 +1,11 @@
+{
+  "name": "stl-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An offline, CPU-rendered STL viewer and reproducible CC0 geometry fixtures.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

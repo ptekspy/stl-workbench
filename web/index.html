@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An offline STL inspection workbench with a CPU renderer and original CC0 test models.">
+  <title>STL Workbench</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">W<span>·</span></span><div><strong>STL WORKBENCH</strong><span class="brand-caption">A closer look, before the first layer.</span></div></div>
+    <div class="header-right"><span class="offline"><i></i>OFFLINE & LOCAL</span><span class="version">STARTER / 0.1</span></div>
+  </header>
+  <main class="workspace">
+    <aside class="library" aria-label="Model library">
+      <div class="library-top">
+        <p class="eyebrow">YOUR WORKSPACE</p>
+        <h1>Model library <span id="library-count">20</span></h1>
+        <p class="sidebar-intro">A collection of shapes.<br>A foundation for what comes next.</p>
+        <button id="open-file" class="open-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h7l2 3h9l-2 10H3V7Zm0 0V4h7l2 3h7v3"/></svg>Open STL file<span class="plus">+</span></button>
+        <input id="file-input" type="file" accept=".stl" hidden>
+        <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search" type="search" placeholder="Find a sample model" aria-label="Search sample models"></label>
+        <div class="filters" role="group" aria-label="Library filter"><button id="filter-all" class="selected" aria-pressed="true">All models</button><button id="filter-stl" aria-pressed="false">STL only</button></div>
+      </div>
+      <div id="model-list" class="model-list" aria-label="Sample models"></div>
+      <div class="library-footer"><span class="cc-badge">CC0</span><p>Original, reproducible fixtures.<br>No accounts. No uploads.</p></div>
+    </aside>
+
+    <section class="main-panel" aria-label="STL viewer">
+      <div class="document-bar"><div><div class="breadcrumb">INSPECT <span>/</span> MODEL VIEWER</div><h2 id="document-title">Opening the workbench…</h2></div><span id="file-format" class="format-pill">STL</span></div>
+      <div id="error-banner" class="error-banner" role="alert" hidden><span id="error-message"></span><button id="dismiss-error" aria-label="Dismiss error">×</button></div>
+      <div id="viewport" class="viewport" aria-busy="true">
+        <canvas id="canvas" tabindex="0" aria-label="3D model view. Drag to orbit, shift-drag or right-drag to pan, scroll to zoom. F fits the model."></canvas>
+        <div class="viewport-top"><div class="view-select"><label for="view-preset" class="sr-only">Camera view</label><select id="view-preset"><option value="iso">Isometric</option><option value="front">Front</option><option value="right">Right</option><option value="top">Top</option></select><span class="orthographic">ORTHOGRAPHIC</span></div><div class="viewport-tools"><button id="toggle-grid" class="tool active" aria-label="Toggle ground grid" aria-pressed="true" title="Ground grid (G)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 10h16M4 15h16M10 4v16M15 4v16"/></svg></button><button id="toggle-wire" class="tool" aria-label="Toggle wireframe" aria-pressed="false" title="Wireframe (W)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 6v8l-9 5-9-5V9l9-6Zm0 0v19M3 9l18 8M21 9 3 17"/></svg></button><span class="tool-divider"></span><button id="fit-view" class="tool" aria-label="Fit model to view" title="Fit model (F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5M8 8h8v8H8z"/></svg></button></div></div>
+        <div id="loading" class="loading"><span class="spinner"></span><span id="loading-text">Preparing the model</span></div>
+        <div id="empty-view" class="empty-view" hidden><strong>Your next print starts here.</strong><span>Open an STL file or choose a sample from the library.</span></div>
+        <div id="drop-overlay" class="drop-overlay" hidden><strong>Drop one STL to inspect</strong><span>The file stays on this device.</span></div>
+        <div class="viewport-bottom"><div class="control-hints"><span><b>↔</b> Drag to orbit</span><span><b>⇧</b> Shift + drag to pan</span><span><b>↕</b> Scroll to zoom</span></div><div class="scale-ruler"><span id="scale-label">— mm</span><i></i></div></div>
+        <div class="axis-key" aria-label="World axes"><span class="axis-x">X</span><span class="axis-y">Y</span><span class="axis-z">Z ↑</span></div>
+      </div>
+      <div class="statusbar"><span id="model-status" role="status" aria-live="polite">Loading sample library</span><span class="renderer-status"><i></i>CPU RENDERER<span id="render-time"></span></span></div>
+      <div class="next-step"><div class="next-icon" aria-hidden="true">↗</div><div><strong>First, understand the shape.</strong><p>This starter is a viewer. Geometry checks, cross-sections and adaptive layers are future milestones.</p></div><span class="read-only">READ ONLY</span></div>
+    </section>
+
+    <aside class="inspector" aria-label="Model properties">
+      <div class="inspector-heading"><span class="eyebrow">MODEL DETAILS</span><span class="tiny-cross" aria-hidden="true">⊞</span></div>
+      <section class="inspector-section"><p class="section-label">BOUNDING DIMENSIONS <span>mm</span></p><div class="dimensions"><div><span class="dimension-axis axis-x">X</span><strong id="dim-x">—</strong><span>WIDTH</span></div><div><span class="dimension-axis axis-y">Y</span><strong id="dim-y">—</strong><span>DEPTH</span></div><div><span class="dimension-axis axis-z">Z</span><strong id="dim-z">—</strong><span>HEIGHT</span></div></div><div class="dimension-note">Axis-aligned bounds, before any rotation.</div></section>
+      <section class="inspector-section"><p class="section-label">FILE OVERVIEW</p><dl class="file-info"><div><dt>Encoding</dt><dd id="encoding">—</dd></div><div><dt>Triangles</dt><dd id="triangles">—</dd></div><div><dt>File size</dt><dd id="file-size">—</dd></div><div><dt>Source</dt><dd id="source">—</dd></div></dl><p id="mesh-note" class="mesh-note" hidden></p></section>
+      <section class="inspector-section"><label class="section-label" for="units">INTERPRET STL UNITS</label><select id="units" class="unit-select"><option value="1">Millimetres (mm)</option><option value="10">Centimetres (cm)</option><option value="25.4">Inches (in)</option><option value="1000">Metres (m)</option></select><p class="helper">STL does not store units. Millimetres are assumed; change this to match your model. Dimensions above are always shown in mm.</p></section>
+      <section class="inspector-section fixture-section"><p class="section-label">ABOUT THIS SAMPLE</p><h3 id="sample-title">Original geometry</h3><p id="sample-description" class="helper">Choose a sample to explore.</p><div id="sample-tags" class="tags"></div><a id="download-model" class="download-link" href="#" download hidden>Download this STL <span aria-hidden="true">↧</span></a></section>
+      <div class="inspector-footnote"><span aria-hidden="true">◇</span><p>One model at a time.<br>Your original file is never modified.</p></div>
+    </aside>
+  </main>
+  <noscript>This viewer needs JavaScript enabled. All scripts are included locally.</noscript>
+</body>
+</html>
